@@ -1,1 +1,1 @@
-docs: update README with setup instructions\n
+docs: update README with setup instructions\ndocs: update README with setup instructions\n
